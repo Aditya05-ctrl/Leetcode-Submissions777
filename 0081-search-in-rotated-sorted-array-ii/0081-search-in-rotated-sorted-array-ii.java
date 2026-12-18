@@ -2,7 +2,6 @@ class Solution {
     public boolean search(int[] arr, int target) {
         int start=0;
         int end=arr.length-1;
-        boolean ans=false; //we have to return true or false
         while(start<=end){
             int mid=start+(end-start)/2;
             if(target==arr[mid]){
@@ -36,6 +35,6 @@ class Solution {
                 }
             }
         }
-        return ans;
+        return false;
     }
 }
