@@ -14,10 +14,11 @@ class Solution {
             if(arr[start]==arr[mid] && arr[mid]==arr[end]){
                 start++;
                 end--;
+                continue;
             }
 
             //if left half is sorted
-            else if(arr[start]<=arr[mid]){
+            if(arr[start]<=arr[mid]){
                 if(target>=arr[start] && target<arr[mid]){
                     end=mid-1;
                 }
