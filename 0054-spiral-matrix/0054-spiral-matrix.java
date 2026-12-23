@@ -9,22 +9,22 @@ class Solution {
         int endcol=m-1;
         while(startrow<=endrow && startcol<=endcol){
             for(int j=startcol;j<=endcol;j++){
-                result.add(matrix[startrow][j]);
+                result.add(matrix[startrow][j]); //adds first row elements col varies row remains fixed
             }
             startrow+=1;
             for(int i=startrow;i<=endrow;i++){
-                result.add(matrix[i][endcol]);
+                result.add(matrix[i][endcol]);//adds last col elements row varies col remains fixed
             }
             endcol-=1;
             if(startrow<=endrow){
                 for(int j=endcol;j>=startcol;j--){
-                    result.add(matrix[endrow][j]);
+                    result.add(matrix[endrow][j]);//adds last row elements row fixed col varies
                 }
                 endrow-=1;
             }
             if(startcol<=endcol){
                 for(int i=endrow;i>=startrow;i--){
-                    result.add(matrix[i][startcol]);
+                    result.add(matrix[i][startcol]); //adds first col elements col fixed row varies
                 }
                 startcol+=1;
             }
