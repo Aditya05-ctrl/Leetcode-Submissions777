@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Aditya05-ctrl/Leetcode-Submissions777/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/Aditya05-ctrl/Leetcode-Submissions777/tree/master/0054-spiral-matrix) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aditya05-ctrl/Leetcode-Submissions777/tree/master/0540-single-element-in-a-sorted-array) |
 ## Binary Search
 |  |
@@ -24,4 +25,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Aditya05-ctrl/Leetcode-Submissions777/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/Aditya05-ctrl/Leetcode-Submissions777/tree/master/0054-spiral-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/Aditya05-ctrl/Leetcode-Submissions777/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
